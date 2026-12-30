@@ -1,56 +1,52 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Времена глаголов — 8 времён</title><style>*{box-sizing:border-box}
-body{margin:0;font:16px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#0a0e1a;color:#e2e8f0}
-header{padding:30px 20px 16px;border-bottom:1px solid #1e293b;background:linear-gradient(180deg,#101728,#0a0e1a)}
-h1{margin:0 0 6px;font-size:28px;background:linear-gradient(90deg,#3b82f6,#8b5cf6);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
-.sub{color:#94a3b8;font-size:14px}
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Времена глаголов — полный тренажёр</title><style>*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#FBFAF6;color:#17262D}
+header{padding:26px 20px 12px;border-bottom:1px solid #E4E0D6}h1{margin:0 0 6px;font-size:26px}.sub{color:#5b6b73;font-size:14px}
 main{max-width:940px;margin:0 auto;padding:18px}
-h2{font-size:20px;margin:24px 0 10px;background:linear-gradient(90deg,#60a5fa,#a78bfa);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+h2{font-size:20px;margin:24px 0 10px;color:#17697F}
 .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
-button{font:inherit;cursor:pointer;border:1px solid #2a3550;background:#141b2d;color:#cbd5e1;border-radius:12px;padding:7px 14px;transition:all .2s ease}
-button:hover{border-color:#3b82f6;color:#60a5fa;transform:translateY(-1px);box-shadow:0 4px 14px rgba(59,130,246,.25)}
-button.on{background:linear-gradient(90deg,#3b82f6,#8b5cf6);color:#fff;border-color:transparent;box-shadow:0 4px 14px rgba(139,92,246,.3)}
-input{font:inherit;padding:8px 12px;border:1px solid #2a3550;border-radius:12px;background:#0f1526;color:#e2e8f0;transition:border-color .2s,box-shadow .2s;width:220px}
-input:focus{outline:none;border-color:#3b82f6;box-shadow:0 0 0 3px rgba(59,130,246,.2)}
-.card{background:#141b2d;border:1px solid #1e293b;border-radius:12px;padding:14px;margin-bottom:10px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
-.card:hover{transform:translateY(-2px);border-color:#3b82f6;box-shadow:0 8px 24px rgba(59,130,246,.15)}
-.qcard{background:#141b2d;border:1px solid #1e293b;border-radius:12px;padding:14px;margin-bottom:10px;transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}
-.qcard:hover{transform:translateY(-2px);border-color:#3b82f6;box-shadow:0 8px 24px rgba(59,130,246,.15)}
-.q{font-size:15px;margin-bottom:8px;line-height:1.7}
-.opts{display:flex;flex-direction:column;gap:6px}.opts button{text-align:left}
-.fb{font-size:14px;margin-top:8px;display:none;background:#0f1526;border:1px solid #1e293b;border-radius:12px;padding:8px 12px}.fb.show{display:block}
-.ok{color:#34d399;font-weight:600}.bad{color:#f87171;font-weight:600}
-.score{font-size:14px;color:#94a3b8;margin:6px 0 12px}.score b{color:#60a5fa}
-.note{font-size:14px;color:#94a3b8;background:#141b2d;border:1px solid #1e293b;border-radius:12px;padding:12px 14px;margin:14px 0;line-height:1.6}
-.text{font-size:15px;line-height:1.7;background:#0f1526;border:1px solid #1e293b;border-radius:12px;padding:12px;margin-bottom:10px}
-.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-table{border-collapse:collapse;width:100%}td,th{border:1px solid #1e293b;padding:6px 10px;text-align:left;font-size:15px}th{background:#1a2338;color:#60a5fa}
-tr:hover td{background:#1a2338}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
-.card b{display:block;margin-bottom:2px}.card .r{font-size:14px;color:#94a3b8}
-.f{font-family:ui-monospace,Consolas,monospace;font-size:15px;color:#60a5fa;margin:4px 0}
-.n{font-size:13px;color:#94a3b8}</style></head>
-<body><header><h1>Времена глаголов — 8 времён</h1><div class="sub">Схемы, слова-маркеры, тренажёр с проверкой.</div></header>
+button{font:inherit;cursor:pointer;border:1px solid #E4E0D6;background:#fff;border-radius:10px;padding:7px 12px}
+button:hover{border-color:#B8471C;color:#B8471C}button.on{background:#17262D;color:#fff;border-color:#17262D}
+.card{background:#fff;border:1px solid #E4E0D6;border-radius:12px;padding:14px;margin-bottom:10px}
+.f{font-family:ui-monospace,Consolas,monospace;font-size:15px;color:#17697F;margin:4px 0}
+.n{font-size:13px;color:#5b6b73}
+.q{font-size:15px;margin-bottom:8px}.opts{display:flex;flex-direction:column;gap:6px}.opts button{text-align:left}
+.fb{font-size:14px;margin-top:8px;display:none;background:#f4f2ec;border-radius:8px;padding:8px 10px}.fb.show{display:block}
+.ok{color:#2E7D5B;font-weight:600}.bad{color:#B8471C;font-weight:600}
+.score{font-size:14px;color:#5b6b73;margin:6px 0 12px}.score b{color:#17262D}
+.bar{height:8px;background:#E4E0D6;border-radius:4px;margin:8px 0 14px;overflow:hidden}.bar i{display:block;height:100%;background:#2E7D5B;width:0%;transition:width .3s}</style></head>
+<body><header><h1>Времена глаголов — 8 времён</h1><div class="sub">Схемы, маркеры, 20 вопросов с объяснениями.</div></header>
 <main><div class="tabs" id="tabs"></div><div id="content"></div></main>
 <script>
 var TIMES=[
- ['Present Simple','I/you/we/they + V, he/she/it + Vs','every day, usually, often','Регулярные действия, расписание'],
- ['Present Continuous','am/is/are + V-ing','now, at the moment','Действие сейчас'],
- ['Past Simple','V2 / V-ed','yesterday, last week, 2 days ago','Завершённое действие в прошлом'],
- ['Past Continuous','was/were + V-ing','at 5 o'clock yesterday, while','Длительное действие в прошлом'],
- ['Present Perfect','have/has + V3','already, just, yet, ever','Результат к настоящему моменту'],
- ['Present Perfect Continuous','have/has been + V-ing','for, since, all day','Действие длилось до сих пор'],
- ['Future Simple','will + V','tomorrow, next week, I think','Простое будущее, обещание'],
- ['going to','am/is/are going to + V','now, look at...','Намерение, предсказание по симптомам']
+ ['Present Simple','I/you/we/they + V, he/she/it + Vs','every day, usually, often, never','Регулярные действия, расписание, факты'],
+ ['Present Continuous','am/is/are + V-ing','now, at the moment, Look!','Действие прямо сейчас'],
+ ['Past Simple','V2 / V-ed','yesterday, last week, 2 days ago, in 1990','Завершённое действие в прошлом'],
+ ['Past Continuous','was/were + V-ing','at 5 o'clock yesterday, while, when','Длительное действие в прошлом'],
+ ['Present Perfect','have/has + V3','already, just, yet, ever, never, recently','Результат к настоящему моменту'],
+ ['Present Perfect Continuous','have/has been + V-ing','for, since, all day, how long','Действие длилось до сих пор'],
+ ['Future Simple','will + V','tomorrow, next week, I think, probably','Простое будущее, обещание, предсказание'],
+ ['going to','am/is/are going to + V','now, look at..., I plan to','Намерение, предсказание по симптомам']
 ];
 var TEST=[
  {q:'She ___ to school every day.',opts:['go','goes','going','gone'],ans:1,why:'Present Simple, 3-е лицо ед.ч. → goes.'},
- {q:'Look! It ___ outside.',opts:['rains','is raining','rained','has rained'],ans:1,why:'Действие сейчас → Present Continuous.'},
+ {q:'Look! It ___ outside.',opts:['rains','is raining','rained','has rained'],ans:1,why:'Look! → действие сейчас → Present Continuous.'},
  {q:'I ___ my homework yesterday.',opts:['do','did','done','doing'],ans:1,why:'Yesterday → Past Simple → did.'},
  {q:'We ___ here since 2010.',opts:['lived','have lived','are living','live'],ans:1,why:'Since 2010 → Present Perfect → have lived.'},
  {q:'I think it ___ tomorrow.',opts:['rains','will rain','is raining','rained'],ans:1,why:'I think + будущее → will rain.'},
  {q:'She usually ___ tea at 8.',opts:['drinks','is drinking','drank','has drunk'],ans:0,why:'Usually → Present Simple → drinks.'},
  {q:'They ___ TV when I came home.',opts:['watch','watched','were watching','have watched'],ans:2,why:'Длительное действие на фоне Past Simple → were watching.'},
- {q:'___ you ever been to London?',opts:['Did','Have','Are','Do'],ans:1,why:'Ever + experience → Present Perfect → Have.'}
+ {q:'___ you ever been to London?',opts:['Did','Have','Are','Do'],ans:1,why:'Ever + experience → Present Perfect → Have.'},
+ {q:'He ___ work at the moment.',opts:['does','is doing','did','has done'],ans:1,why:'At the moment → Present Continuous → is doing.'},
+ {q:'I ___ this book last month.',opts:['read','have read','am reading','was reading'],ans:0,why:'Last month → Past Simple → read.'},
+ {q:'By the way, she ___ already ___ the report.',opts:['has / finished','have / finished','is / finishing','was / finishing'],ans:0,why:'Already → Present Perfect → has finished.'},
+ {q:'Water ___ at 100 °C.',opts:['is boiling','boils','boiled','has boiled'],ans:1,why:'Факт/научный закон → Present Simple → boils.'},
+ {q:'I ___ for you since 7 o'clock.',opts:['wait','have been waiting','am waiting','waited'],ans:1,why:'Since 7 o'clock → Present Perfect Continuous.'},
+ {q:'When I was young, I ___ to swim every summer.',opts:['will go','went','am going','have gone'],ans:1,why:'When I was young → Past Simple → went.'},
+ {q:'Look at those clouds! It ___ rain.',opts:['will','is going to','goes','rains'],ans:1,why:'Видимые признаки → going to.'},
+ {q:'She ___ her keys. She can't find them.',opts:['lost','has lost','loses','is losing'],ans:1,why:'Результат сейчас → Present Perfect → has lost.'},
+ {q:'Don't call me at 8 pm. I ___ dinner.',opts:['will have','will be having','have','am having'],ans:1,why:'Действие в конкретный момент будущего → Future Continuous.'},
+ {q:'The train ___ at 7 o'clock tomorrow morning.',opts:['leaves','is leaving','will leave','has left'],ans:0,why:'Расписание → Present Simple → leaves.'},
+ {q:'I ___ him twice this week.',opts:['saw','have seen','was seeing','see'],ans:1,why:'This week (ещё не закончилось) → Present Perfect → have seen.'},
+ {q:'By next year, we ___ here for ten years.',opts:['will work','will have worked','work','are working'],ans:1,why:'К моменту в будущем → Future Perfect → will have worked.'}
 ];
 var tabs=document.getElementById('tabs'),content=document.getElementById('content');
 var tabsData=['Схемы','Тренажёр'];var cur=0;
@@ -58,15 +54,19 @@ function renderTabs(){tabs.innerHTML='';tabsData.forEach(function(n,i){var b=doc
 function render(){renderTabs();var c=content;c.innerHTML='';
  if(cur===0){var d=document.createElement('div');d.innerHTML='<h2>8 времён</h2>';
   TIMES.forEach(function(t){var x=document.createElement('div');x.className='card';
-   x.innerHTML='<b>'+t[0]+'</b><div class="f">'+t[1]+'</div><div class="n">Маркеры: '+t[2]+' · '+t[3]+'</div>';d.appendChild(x);});c.appendChild(d);}
- else{var d=document.createElement('div');d.innerHTML='<h2>Тренажёр</h2>';var done=0;
+   x.innerHTML='<b>'+t[0]+'</b><div class="f">'+t[1]+'</div><div class="n">Маркеры: '+t[2]+' · '+t[3]+'</div>';d.appendChild(x);});
+  var note=document.createElement('div');note.className='card';note.innerHTML='<b>Как не запутаться:</b> ищи маркеры времени в предложении. Yesterday → Past, every day → Present Simple, since/for → Perfect, now/at the moment → Continuous.';d.appendChild(note);c.appendChild(d);}
+ else{var d=document.createElement('div');d.innerHTML='<h2>20 вопросов</h2>';
+  d.innerHTML+='<div class="bar"><i id="pbar"></i></div><div class="score">Правильно: <b id="done">0</b> из 20</div>';
+  var done=0;
   TEST.forEach(function(t,i){var x=document.createElement('div');x.className='card';
    x.innerHTML='<div class="q"><b>'+(i+1)+'.</b> '+t.q+'</div><div class="opts"></div><div class="fb"></div>';
    var opts=x.querySelector('.opts'),fb=x.querySelector('.fb');
    t.opts.forEach(function(o,j){var b=document.createElement('button');b.textContent=o;b.onclick=function(){var ok=j===t.ans;if(ok)done++;
-    fb.innerHTML=(ok?'<span class="ok">Верно!</span> ':'<span class="bad">Неверно.</span> ')+t.why;fb.classList.add('show');};opts.appendChild(b);});
+    fb.innerHTML=(ok?'<span class="ok">Верно!</span> ':'<span class="bad">Неверно.</span> ')+t.why;fb.classList.add('show');
+    document.getElementById('done').textContent=done;document.getElementById('pbar').style.width=(done/20*100)+'%';};opts.appendChild(b);});
    d.appendChild(x);});
-  var sc=document.createElement('div');sc.className='score';sc.innerHTML='Правильно: <b>'+done+'</b> из '+TEST.length;d.appendChild(sc);c.appendChild(d);}
+  c.appendChild(d);}
 }
 render();
-</script></body></html>
+<\/script></body></html>
